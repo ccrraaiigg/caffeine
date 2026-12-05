@@ -21,6 +21,6 @@
    "author": "Craig Latta",
    "license": "MIT",
    "dependencies": {
-      "ws": "^5.2.5"
+      "ws": "^5.2.8"
    }
 }
